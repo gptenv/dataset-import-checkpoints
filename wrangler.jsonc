@@ -1,0 +1,8 @@
+{
+  "name": "gptenv-dataset-import-checkpoints",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-11-30",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
